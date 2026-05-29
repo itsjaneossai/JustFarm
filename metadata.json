@@ -1,0 +1,8 @@
+{
+  "name": "JustFarm",
+  "description": "An AI-powered agricultural extension platform designed to close the \u0027Extension Gap\u0027 for West African smallholder farmers with multi-lingual advice, interactive weather advisors, crop newsletters, and a zero-data offline playbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
